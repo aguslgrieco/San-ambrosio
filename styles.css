@@ -556,6 +556,8 @@
   .sub-hero .wrap{position:relative;}
   .sub-hero .eyebrow{color:#D9B577; display:block; margin-bottom:14px;}
   .sub-hero h1{font-size:clamp(2.1rem,4vw,3.1rem); max-width:18ch; color:#FBF8F1;}
+  .sub-hero h1.h1-compact{font-size:clamp(1.8rem,3.2vw,2.5rem); max-width:none;}
+  .sub-hero .sub-hero-tagline{margin-top:10px; font-family:'Fraunces', serif; font-style:italic; font-size:clamp(1.1rem,2vw,1.4rem); color:#D9B577;}
   .sub-hero p.lede{margin-top:18px; max-width:52ch; color:#D6DAE4; font-size:16.5px;}
 
   /* ---------- Poster-style sub-hero (real cover image) ---------- */
