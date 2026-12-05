@@ -94,6 +94,7 @@
     color:#E7E2D3; font-size:14.5px; font-weight:500;
     position:relative; padding:6px 0;
   }
+  nav.primary a.nav-italic{font-style:italic;}
   nav.primary a::after{
     content:"";
     position:absolute; left:0; bottom:0; height:1px; width:0;
